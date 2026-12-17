@@ -19,6 +19,16 @@
 > 6. Spring onion on top. Eat straight from the pan, standing up, like you meant it.
 > Pro tip: the 2 tbsp of starchy noodle water is the sauce — skip it and the oil pools; add it and it clings.
 
+## How it works
+
+`main.py` (pure Python standard library) assembles the card from structured
+parts — title, an exact-amount ingredient tuple, six timed steps and the pro
+tip — validates that it lands inside the 600–950 character card window
+(897 characters) and the 1000-character gate limit, then writes it to
+`/output/entry.txt`. The timings carry the technique: garlic from a cold pan
+to pale gold, chilli bloomed off the heat so it never burns, and starchy
+noodle water emulsifying the oil into a sauce that clings.
+
 ## Run it
 
 ```sh
